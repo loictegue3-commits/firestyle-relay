@@ -1,0 +1,12 @@
+{
+  "name": "firestyle-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal FIRESTYLE test web service for Render",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
